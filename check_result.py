@@ -1,14 +1,29 @@
 class CheckResult:
     def __init__(self, name, description, measured, requirement, passed):
-        self.name = "result"
-        self.description = "desc."
-        self.measured = "measured"
-        self.requirement "req."
-        self.passed = "false"
+        self.name = name
+        self.description = description
+        self.measured = measured
+        self.requirement = requirement
+        self.passed = passed
 
-    def to_dict()
-        return 
+
+
+    def to_dict(self):i
+            "Name:":self.name,
+            "Description:":self.description,
+            "Measured:":self.measured,
+            "Requirement:":self.requirement,
+            "Result:":self.passed
+        }
 
     def __str__(self):
-        return f" "
+        #in the instructions it didnt say to include name but i did just in case
+        return f"Name:{self.name}, Description:{self.description}, Measured:{self.measured}, Requirement:{self.requirement}, Result:{self.passed}"
 
+result = CheckResult(name, description, measured, requirement, passed)
+
+print(result.name)
+print(result.description)
+print(result.measured)
+print(result.requirement)
+print(result.result) 
