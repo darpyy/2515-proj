@@ -106,6 +106,41 @@ def test_create_check_disk(fake_system):
     assert result.description == specification["description"]
 
 
+
+
+
+
+
+
+
+
+
+
+def test_cpu_check(fake_system):
+
+    assert 
+    assert isinstance(result, CheckResult)
+ 
+    failing_check = checks.CPUCheck(9, "At least 9 logical CPUs.")
+    assert failing_check.run().passed is False
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 def test_create_check_memory(fake_system):
     """A memory specification creates a MemoryCheck with its policy values."""
     specification = {

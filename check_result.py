@@ -6,9 +6,8 @@ class CheckResult:
         self.requirement = requirement
         self.passed = passed
 
-
-
-    def to_dict(self):i
+    def to_dict(self):
+        {
             "Name:":self.name,
             "Description:":self.description,
             "Measured:":self.measured,
